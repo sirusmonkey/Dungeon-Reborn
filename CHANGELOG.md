@@ -1,10 +1,18 @@
 # Changelog
 
-Player-facing changes in each alpha build, newest first. Downloads are on the [releases page](https://github.com/sirusmonkey/Dungeon-Reborn/releases).
+Player-facing changes in each alpha build, newest first. Downloads are on the [releases page](https://github.com/sirusmonkey/Dungeon-Reborn/releases). 0.1.46 is the first public release; earlier versions were private test builds.
 
-## Unreleased - Tougher Ascensions
+## Alpha 0.1.46 - Better Ascensions
 
+- Player names: the game asks you to choose a name (3 to 16 letters, numbers or spaces) the first time you enter the dungeon, ready for leaderboards. There's a Random name button, and you can change it any time under More, then Settings, then Profile. Your name shows on the title screen and stays if you start a new game.
+- Unlimited Ascensions stay winnable: monster health is 4x, 16x and 64x in Ascensions 1 to 3, then doubles each Ascension after that (128x, 256x, 512x and so on) instead of multiplying by 4 forever.
+- Fast start: a new Ascension begins at a quarter of your best floor in the climb you're leaving (floor 371 after reaching 1500), up to floor 501, instead of floor 1.
+- Ascensions pay properly. Fight gold and XP are paid at the same level as Ascension gear (your previous best floor plus the floor you're on), plus 50% per Ascension. Before, gold and XP dropped back to early-floor amounts.
+- Boss clears and hall gates give Soul Shards again in every Ascension: half the normal amount in Ascension 1, the full amount in Ascension 2, and more after that. Ascension boss clears can also drop Reforging Crests again.
+- Ascension perks: every Ascension you start gives 2 perk points. Spend them under More, then Soul Shards on +20% attack, +20% health, +6% attack speed, +25% gold or +25% XP per point. Perks are permanent and reset for free. If you're already in Ascension 1, your 2 points are waiting.
+- Titles: Ascension 1 makes you an Ascendant, then Exalted, Transcendent, Eternal and Mythbound. Your title replaces "Hero" next to your class, shows on the title screen, and your hero glows in the Ascension's colour (gold, blue, violet, red, white).
 - Each Ascension now multiplies monster and boss health by 4 instead of 2: 4x in Ascension 1, 16x in Ascension 2, 64x in Ascension 3. If you're already in Ascension 1, monsters switch from 2x to 4x straight away.
+- The game now tells you when a new alpha is out. It checks for updates at most every six hours, shows what's new, and opens the download page if you tap Download. Tap Skip this version to stop being reminded about that one. More, then Settings, then Updates has a Check for updates now button and a switch to turn the check off. Only a small version file is downloaded; nothing about you or your save is sent.
 
 ## Alpha 0.1.45 - Better Ascension drop rarity
 

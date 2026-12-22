@@ -20,11 +20,11 @@
 
 ## Download
 
-Grab the APK from the **[latest release](https://github.com/sirusmonkey/Dungeon-Reborn/releases/latest)**.
+Grab the APK from the **[latest release](https://github.com/sirusmonkey/Dungeon-Reborn/releases/latest)** (about 140 MB, Android 7.0 or newer).
 
 1. Open the release page on your phone and tap the `.apk` file under **Assets**.
 2. If Android asks, allow your browser to install unknown apps. That's needed for any game installed outside the Play Store.
-3. Open Dungeon Reborn and pick up where the intro leaves you.
+3. Open Dungeon Reborn and choose a name.
 
 The game is in alpha. Expect balance changes between versions, and the odd rough edge.
 
@@ -53,7 +53,7 @@ The game checks this repository for new versions when it starts (at most every s
 
 **Things to do besides climbing.** Eight gathering and crafting skills (woodcutting, mining, fishing, herbalism, smelting, cooking, alchemy and the forge), twelve towns with daily markets, rotating elite events and three endgame raids.
 
-**Ascension.** Reach floor 1500 and you can start again from floor 1 with every monster on 4x health, then 16x, then 64x. You keep your hero and gear, drops get better with each Ascension, and your best floor in every one is kept as a record.
+**Ascension.** Reach floor 1500 and you can Ascend: you start again at a quarter of your best floor with every monster on 4x health, then 16x and 64x, then double each time after that, so there's no final Ascension. You keep your hero and gear, and each Ascension brings better drops, gold, XP and Soul Shards, two perk points, a new title and a hero glow. Your best floor in every Ascension is kept as a record.
 
 ## Feedback
 
