@@ -1,0 +1,36 @@
+name: Bug report
+description: Something broke, looks wrong, or doesn't do what it says.
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      description: Shown under More → Settings → Updates, e.g. 0.1.46.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone and Android version
+      placeholder: Pixel 8, Android 15
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      placeholder: |
+        1. Go to Party → Gear
+        2. Tap Sell Junk
+        3. ...
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or anything else
+      description: Drag images in here. Your floor and level help with balance bugs.

@@ -1,0 +1,15 @@
+name: Idea or balance feedback
+description: Suggest a feature, or tell us something feels too easy, too slow or too grindy.
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?
+      description: What were you doing when you wanted this? Floor, level and Ascension help for balance notes.
