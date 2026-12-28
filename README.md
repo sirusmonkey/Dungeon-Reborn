@@ -18,6 +18,10 @@
 
 ---
 
+## Backpack shortcuts in testing
+
+In the private test build, tap **Backpack** in Gear or **Expand backpack** after automatic sales or blocked drops. Review the price and your gold before confirming four extra slots. A full 60-slot bag offers a shortcut to review spare gear. The public download below remains on the latest published version.
+
 ## Download
 
 Grab the APK from the **[latest release](https://github.com/sirusmonkey/Dungeon-Reborn/releases/latest)** (about 140 MB, Android 7.0 or newer).

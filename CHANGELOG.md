@@ -2,6 +2,10 @@
 
 Player-facing changes in each alpha build, newest first. Downloads are on the [releases page](https://github.com/sirusmonkey/Dungeon-Reborn/releases). 0.1.46 is the first public release; earlier versions were private test builds.
 
+## In testing - Backpack shortcuts
+
+- Gear and the offline recap now offer a backpack expansion shortcut. Check the price, available gold and any shortfall before confirming. At maximum capacity, review spare gear.
+
 ## Alpha 0.1.46 - Better Ascensions
 
 - Player names: the game asks you to choose a name (3 to 16 letters, numbers or spaces) the first time you enter the dungeon, ready for leaderboards. There's a Random name button, and you can change it any time under More, then Settings, then Profile. Your name shows on the title screen and stays if you start a new game.
