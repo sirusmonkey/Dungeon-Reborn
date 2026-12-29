@@ -1,13 +1,13 @@
 {
-  "version": "0.1.46",
-  "date": "2026-12-22",
+  "version": "0.1.47",
+  "date": "2026-12-30",
   "url": "https://github.com/sirusmonkey/Dungeon-Reborn/releases/latest",
   "notes": [
-    "First public alpha.",
-    "Unlimited Ascensions: 4x, 16x, 64x health, then doubling.",
-    "Ascensions start further up and pay better gold, XP and Soul Shards.",
-    "Ascension perks, titles and a hero glow.",
-    "Choose a player name.",
-    "Update prompts like this one."
+    "New games auto-cast skills. Existing saves keep their settings.",
+    "Better boss forecasts and a smoother first climb through floors 40–60.",
+    "Optional leaderboards for the latest public build.",
+    "Mythic and upgraded gear protection from automatic sales.",
+    "Offline sales receipts and a full backpack warning.",
+    "Offline combat runs at 10% speed. Skilling runs at full speed."
   ]
 }
