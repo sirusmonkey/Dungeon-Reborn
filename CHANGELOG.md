@@ -2,8 +2,28 @@
 
 Player-facing changes in each alpha build, newest first. Downloads are on the [releases page](https://github.com/sirusmonkey/Dungeon-Reborn/releases). 0.1.46 is the first public release; earlier versions were private test builds.
 
+## Alpha 0.1.47 - First climb, leaderboards and loot protection
+
+- New games cast your skills automatically, so new players aren't stuck on the first boss. Existing saves keep their setting; change it under More, then Settings, then Combat, then Warrior auto skills.
+- The button before a boss now says Challenge Boss.
+- After losing to a boss, the result screen tells you when you have gold to spend on skill ranks or gear upgrades.
+
+- Boss forecasts account for automatic skills, cooldowns, recent losses, heavy attacks, enrage, guard, healing and party support. Manual casts can still improve your chances.
+- Bosses on your first climb have less health around floors 40–60. The usual curve returns by floor 80.
+- Offline combat earns rewards at 10% of normal pace for up to eight hours. Skilling continues at full speed.
+- Your first boss tip now links to upgrades and rewards. More also has quick actions to collect rewards and review upgrades.
+- Through floor 60, More shows a single dot for waiting rewards. Open it to see the individual counts. Regular kills show gold and XP together.
+- More → Leaderboards shows the top 25 by Ascension and best floor. Choose when to share your score or remove your entry. The board requires the latest public version.
+
+- The offline recap now shows automatic sales from a full backpack. View offline sales lists the gear and gold credited for each item.
+- Mythic gear is protected from automatic sales by default. Change this under More → Settings → Loot. Upgraded gear is always protected from automatic sales.
+- If all spares are protected, the game warns you to free a slot and reports blocked drops in the recap.
+
+- The pause and resume buttons now have larger, centred icons and a wider tap area.
+
 ## Alpha 0.1.46 - Better Ascensions
 
+- Offline progress: fights keep going for up to 8 hours while the game is closed, at 10% of your normal pace. Skilling jobs still run offline at full speed.
 - Player names: the game asks you to choose a name (3 to 16 letters, numbers or spaces) the first time you enter the dungeon, ready for leaderboards. There's a Random name button, and you can change it any time under More, then Settings, then Profile. Your name shows on the title screen and stays if you start a new game.
 - Unlimited Ascensions stay winnable: monster health is 4x, 16x and 64x in Ascensions 1 to 3, then doubles each Ascension after that (128x, 256x, 512x and so on) instead of multiplying by 4 forever.
 - Fast start: a new Ascension begins at a quarter of your best floor in the climb you're leaving (floor 371 after reaching 1500), up to floor 501, instead of floor 1.
@@ -12,7 +32,8 @@ Player-facing changes in each alpha build, newest first. Downloads are on the [r
 - Ascension perks: every Ascension you start gives 2 perk points. Spend them under More, then Soul Shards on +20% attack, +20% health, +6% attack speed, +25% gold or +25% XP per point. Perks are permanent and reset for free. If you're already in Ascension 1, your 2 points are waiting.
 - Titles: Ascension 1 makes you an Ascendant, then Exalted, Transcendent, Eternal and Mythbound. Your title replaces "Hero" next to your class, shows on the title screen, and your hero glows in the Ascension's colour (gold, blue, violet, red, white).
 - Each Ascension now multiplies monster and boss health by 4 instead of 2: 4x in Ascension 1, 16x in Ascension 2, 64x in Ascension 3. If you're already in Ascension 1, monsters switch from 2x to 4x straight away.
-- The game now tells you when a new alpha is out. It checks for updates at most every six hours, shows what's new, and opens the download page if you tap Download. Tap Skip this version to stop being reminded about that one. More, then Settings, then Updates has a Check for updates now button and a switch to turn the check off. Only a small version file is downloaded; nothing about you or your save is sent.
+- Leaderboards and online features (coming later) will only be open to players on the latest version. Older versions keep working offline; Settings, then Updates shows whether you're eligible.
+- The game now tells you when a new alpha is out. It checks for updates at most every six hours, shows what's new, and opens the download page if you tap Download. Tap Skip this version to stop being reminded about that one. More, then Settings, then Updates has a Check for updates now button and a switch to turn off update prompts. Only a small version file is downloaded; nothing about you or your save is sent.
 
 ## Alpha 0.1.45 - Better Ascension drop rarity
 

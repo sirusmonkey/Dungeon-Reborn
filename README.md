@@ -30,7 +30,7 @@ The game is in alpha. Expect balance changes between versions, and the odd rough
 
 ### Updating
 
-The game checks this repository for new versions when it starts (at most every six hours) and offers the download when one is out. Installing a new APK over the old one keeps your save. You can turn the check off, or run it by hand, under **More → Settings → Updates**. The check only downloads [`version.json`](version.json); nothing about you or your save is sent anywhere.
+The game checks this repository for new versions when it starts (at most every six hours) and offers the download when one is out. Installing a new APK over the old one keeps your save. You can hide update prompts or check manually under **More → Settings → Updates**. The version check only downloads [`version.json`](version.json).
 
 ## Screenshots
 
@@ -43,17 +43,21 @@ The game checks this repository for new versions when it starts (at most every s
 
 ## What's in it
 
-**The climb.** Twelve regions of 125 floors each, from the Catacombs down to the Astral Sanctuary, with a boss every ten floors. Combat runs by itself, online and offline. Tap the fight to land extra strikes, or let auto-skills cast for you.
+**The climb.** Twelve regions of 125 floors each, from the Catacombs down to the Astral Sanctuary, with a boss every ten floors. New games cast Warrior skills automatically. Existing saves keep their settings. Tap the fight to land extra strikes. Boss forecasts use your build, skill timing and recent fights.
+
+**Offline progress.** Combat earns rewards at 10% of normal pace for up to eight hours. Skilling runs at full speed. The return summary lists automatic gear sales and the gold credited.
 
 **A party that grows with you.** The Mage, Thief and Archer join as followers on the way down, each with their own skills, gear and bond levels. Six pets ride along and add gold, loot, healing or extra hits.
 
-**Gear you can read at a glance.** Every item has one stat, and rarity decides how big it is. Upgrade pieces to +10, collect sets and boss trophies, and let Sell Junk clear anything that isn't an upgrade.
+**Gear you can read at a glance.** Upgrade gear, collect sets and earn boss trophies. The game protects Mythic gear from automatic sales by default. Change this under **More → Settings → Loot**. Upgraded gear is always protected from automatic sales. If every spare is protected, free a slot to collect new drops.
 
 **Builds.** Five class skills, party passives, a talent tree with saved plans, Soul Shard blessings and relics. Save loadouts and swap automatically between a boss build and a climbing build.
 
 **Things to do besides climbing.** Eight gathering and crafting skills (woodcutting, mining, fishing, herbalism, smelting, cooking, alchemy and the forge), twelve towns with daily markets, rotating elite events and three endgame raids.
 
 **Ascension.** Reach floor 1500 and you can Ascend: you start again at a quarter of your best floor with every monster on 4x health, then 16x and 64x, then double each time after that, so there's no final Ascension. You keep your hero and gear, and each Ascension brings better drops, gold, XP and Soul Shards, two perk points, a new title and a hero glow. Your best floor in every Ascension is kept as a record.
+
+**Leaderboards.** Open **More → Leaderboards** in the latest public version to see the top 25 by Ascension and best floor. Sharing is optional. Confirming a share sends your chosen name, score, random player ID and an ownership key. Only the name and score appear publicly. You can remove your entry from the same screen. Keep save backups private. Older builds can still play offline.
 
 ## Feedback
 
